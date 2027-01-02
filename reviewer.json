@@ -1,5 +1,5 @@
 {
-  "ios": {"access": true, "version": "1.0.1", "code": "FUWA-2345-ABCD"},
+  "ios": {"access": false, "version": "1.0.2", "code": "FUWA-2345-ABCD"},
   "macos": {"access": true, "version": "1.0.0", "code": "FUWA-2345-ABCD"},
   "android": {"access": true, "version": "1.0.1", "code": "FUWA-2345-ABCD"}
 }
